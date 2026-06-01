@@ -10,6 +10,5 @@ desktop.ini
 .vscode/
 .idea/
 
-# Temporary files
-*.tmp
-*.bak
+# npm auth (contains token, do not commit)
+.npmrc
